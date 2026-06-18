@@ -1,0 +1,6 @@
+{
+  "name": "ScrapToPage",
+  "description": "Eco-modern circular platform turning agricultural waste and electronic scrap into premium paper and packaging with real-time IoT science monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
